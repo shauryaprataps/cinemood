@@ -1,0 +1,148 @@
+
+> cinemood@0.1.0 dev
+> next dev --hostname 127.0.0.1 --port 3000
+
+   ▲ Next.js 15.5.22
+   - Local:        http://127.0.0.1:3000
+   - Network:      http://127.0.0.1:3000
+
+ ✓ Starting...
+ ✓ Ready in 3.6s
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 23.4s (1644 modules)
+ GET /dashboard 200 in 25730ms
+ ○ Compiling / ...
+ ✓ Compiled / in 2.8s (1708 modules)
+ GET / 200 in 4723ms
+ GET / 200 in 237ms
+ GET /dashboard 200 in 1195ms
+ ○ Compiling /search ...
+ ✓ Compiled /collection/[slug] in 4.5s (1738 modules)
+ GET /search 200 in 5228ms
+ GET /collection/movies-that-feel-like-winter 200 in 4303ms
+ ○ Compiling /movie/[id] ...
+ ✓ Compiled /movie/[id] in 3.6s (1750 modules)
+ GET /collection/movies-that-feel-like-winter 200 in 4550ms
+ GET / 200 in 1173ms
+ GET /movie/m-81 200 in 5372ms
+ GET /search 200 in 154ms
+ GET /dashboard 200 in 182ms
+ GET /search 200 in 104ms
+ GET /collection/movies-that-feel-like-winter 200 in 144ms
+ ○ Compiling /saved ...
+ ✓ Compiled /history in 9.3s (1777 modules)
+ GET /saved 200 in 9718ms
+ GET /saved 200 in 275ms
+ GET /history 200 in 8356ms
+ GET /saved 200 in 98ms
+ GET /saved 200 in 110ms
+ GET /saved 200 in 95ms
+ GET /dashboard 200 in 147ms
+ GET /search 200 in 117ms
+ GET /collection/movies-that-feel-like-winter 200 in 222ms
+ GET /dashboard 200 in 473ms
+ GET /collection/movies-that-feel-like-winter 200 in 115ms
+ GET /saved 200 in 78ms
+ ○ Compiling /profile ...
+ GET /history 200 in 5785ms
+ ✓ Compiled /profile in 13.7s (1793 modules)
+ GET /profile 200 in 14724ms
+ GET /collection/movies-that-feel-like-winter 200 in 6957ms
+ GET /profile 200 in 159ms
+ GET /dashboard 200 in 3896ms
+ GET /profile 200 in 250ms
+ GET /dashboard 200 in 399ms
+ GET /dashboard 200 in 334ms
+ GET /dashboard 200 in 247ms
+ GET /dashboard 200 in 241ms
+ GET /dashboard 200 in 244ms
+ GET /dashboard 200 in 178ms
+ GET /dashboard 200 in 115ms
+ ✓ Compiled in 796ms (792 modules)
+ GET /dashboard 200 in 216ms
+ GET / 200 in 219ms
+ ✓ Compiled in 767ms (792 modules)
+ ✓ Compiled in 620ms (792 modules)
+ GET /dashboard 200 in 673ms
+ GET / 200 in 807ms
+ GET /dashboard 200 in 182ms
+ ✓ Compiled in 368ms (792 modules)
+ GET / 200 in 876ms
+ ✓ Compiled in 447ms (792 modules)
+ GET /dashboard 200 in 608ms
+ GET / 200 in 479ms
+ GET /dashboard 200 in 111ms
+ GET / 200 in 117ms
+ ✓ Compiled in 324ms (792 modules)
+ ✓ Compiled in 684ms (792 modules)
+ GET /dashboard 200 in 732ms
+ GET / 200 in 793ms
+ GET /dashboard 200 in 97ms
+ GET / 200 in 106ms
+ ✓ Compiled in 347ms (792 modules)
+ ✓ Compiled in 561ms (792 modules)
+ GET /dashboard 200 in 608ms
+ GET / 200 in 674ms
+ GET /dashboard 200 in 98ms
+ GET / 200 in 121ms
+ ✓ Compiled in 330ms (792 modules)
+ ✓ Compiled in 513ms (792 modules)
+ GET /dashboard 200 in 559ms
+ GET / 200 in 626ms
+ GET /dashboard 200 in 107ms
+ GET / 200 in 120ms
+ ✓ Compiled in 334ms (792 modules)
+ ✓ Compiled in 488ms (792 modules)
+ GET /dashboard 200 in 536ms
+ GET / 200 in 593ms
+ GET /dashboard 200 in 87ms
+ GET / 200 in 109ms
+ ✓ Compiled in 338ms (792 modules)
+ ✓ Compiled in 518ms (792 modules)
+ GET /dashboard 200 in 516ms
+ GET / 200 in 528ms
+ GET /dashboard 200 in 215ms
+ GET / 200 in 154ms
+ ✓ Compiled in 589ms (792 modules)
+ ✓ Compiled in 549ms (792 modules)
+ GET /dashboard 200 in 583ms
+ GET / 200 in 657ms
+ GET /dashboard 200 in 105ms
+ GET / 200 in 111ms
+ ✓ Compiled in 363ms (792 modules)
+ ✓ Compiled in 489ms (792 modules)
+ GET /dashboard 200 in 572ms
+ GET / 200 in 664ms
+ GET /dashboard 200 in 117ms
+ GET / 200 in 122ms
+ ✓ Compiled in 532ms (792 modules)
+ ✓ Compiled in 721ms (792 modules)
+ GET /dashboard 200 in 771ms
+ GET / 200 in 825ms
+ GET /dashboard 200 in 95ms
+ GET / 200 in 160ms
+ ✓ Compiled in 700ms (792 modules)
+ ✓ Compiled in 637ms (792 modules)
+ GET /dashboard 200 in 684ms
+ GET / 200 in 769ms
+ GET /dashboard 200 in 105ms
+ GET / 200 in 174ms
+ ✓ Compiled in 1896ms (1766 modules)
+ GET /dashboard 200 in 2529ms
+ GET / 200 in 2803ms
+ ✓ Compiled in 1107ms (1766 modules)
+ GET /dashboard 200 in 1989ms
+ GET / 200 in 1893ms
+ ✓ Compiled in 1364ms (1766 modules)
+ GET /dashboard 200 in 1592ms
+ GET / 200 in 1318ms
+ GET /dashboard 200 in 164ms
+ GET /dashboard 200 in 177ms
+ GET / 200 in 196ms
+ GET / 200 in 114ms
+ ✓ Compiled in 406ms (787 modules)
+ GET /dashboard 200 in 211ms
+ GET / 200 in 221ms
+ ✓ Compiled in 490ms (787 modules)
+ GET /dashboard 200 in 218ms
+ GET / 200 in 246ms
